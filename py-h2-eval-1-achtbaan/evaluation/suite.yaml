@@ -1,0 +1,32 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        152
+      stdout: |
+        Welkom aan boord!
+  - testcases:
+    - stdin: |
+        131
+      stdout: |
+        Je bent nog 9 cm te klein.
+  - testcases:
+    - stdin: |
+        140
+      stdout: |
+        Welkom aan boord!
+  - testcases:
+    - stdin: |
+        139
+      stdout: |
+        Je bent nog 1 cm te klein.
+  - testcases:
+    - stdin: |
+        141
+      stdout: |
+        Welkom aan boord!
+  - testcases:
+    - stdin: |
+        98
+      stdout: |
+        Je bent nog 42 cm te klein.

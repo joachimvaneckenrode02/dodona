@@ -1,0 +1,74 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        9
+        10
+      stdout: |
+        Mogelijke codes: 1000
+        Codes met de juiste som: 63
+        Aandeel: 6.3 %
+  - testcases:
+    - stdin: |
+        9
+        0
+      stdout: |
+        Mogelijke codes: 1000
+        Codes met de juiste som: 1
+        Aandeel: 0.1 %
+  - testcases:
+    - stdin: |
+        5
+        7
+      stdout: |
+        Mogelijke codes: 216
+        Codes met de juiste som: 27
+        Aandeel: 12.5 %
+  - testcases:
+    - stdin: |
+        9
+        28
+      stdout: |
+        Mogelijke codes: 1000
+        Codes met de juiste som: 0
+        Aandeel: 0.0 %
+  - testcases:
+    - stdin: |
+        7
+        13
+      stdout: |
+        Mogelijke codes: 512
+        Codes met de juiste som: 42
+        Aandeel: 8.2 %
+  - testcases:
+    - stdin: |
+        9
+        27
+      stdout: |
+        Mogelijke codes: 1000
+        Codes met de juiste som: 1
+        Aandeel: 0.1 %
+  - testcases:
+    - stdin: |
+        6
+        9
+      stdout: |
+        Mogelijke codes: 343
+        Codes met de juiste som: 37
+        Aandeel: 10.79 %
+  - testcases:
+    - stdin: |
+        1
+        2
+      stdout: |
+        Mogelijke codes: 8
+        Codes met de juiste som: 3
+        Aandeel: 37.5 %
+  - testcases:
+    - stdin: |
+        3
+        4
+      stdout: |
+        Mogelijke codes: 64
+        Codes met de juiste som: 12
+        Aandeel: 18.75 %

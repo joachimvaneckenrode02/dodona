@@ -1,0 +1,50 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        programmeren
+      stdout: |
+        Klinkers: 4
+        Medeklinkers: 8
+  - testcases:
+    - stdin: |
+        zee
+      stdout: |
+        Klinkers: 2
+        Medeklinkers: 1
+  - testcases:
+    - stdin: |
+        school
+      stdout: |
+        Klinkers: 2
+        Medeklinkers: 4
+  - testcases:
+    - stdin: |
+        ritme
+      stdout: |
+        Klinkers: 2
+        Medeklinkers: 3
+  - testcases:
+    - stdin: |
+        u
+      stdout: |
+        Klinkers: 1
+        Medeklinkers: 0
+  - testcases:
+    - stdin: |
+        kunstuitleen
+      stdout: |
+        Klinkers: 5
+        Medeklinkers: 7
+  - testcases:
+    - stdin: |
+        angstschreeuw
+      stdout: |
+        Klinkers: 4
+        Medeklinkers: 9
+  - testcases:
+    - stdin: |
+        pff
+      stdout: |
+        Klinkers: 0
+        Medeklinkers: 3

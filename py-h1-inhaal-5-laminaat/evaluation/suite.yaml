@@ -1,0 +1,68 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5.5
+        3.5
+        4
+      stdout: |
+        Vloeroppervlakte: 24.05 m2
+        Laminaat nodig: 25.97 m2
+        Aantal pakken: 12
+        Prijs: 334.8 euro
+        Laminaat over: 0.43 m2
+  - testcases:
+    - stdin: |
+        3.2
+        2.9
+        2.4
+      stdout: |
+        Vloeroppervlakte: 12.16 m2
+        Laminaat nodig: 13.13 m2
+        Aantal pakken: 6
+        Prijs: 167.4 euro
+        Laminaat over: 0.07 m2
+  - testcases:
+    - stdin: |
+        8
+        6.5
+        5.1
+      stdout: |
+        Vloeroppervlakte: 58.12 m2
+        Laminaat nodig: 62.77 m2
+        Aantal pakken: 29
+        Prijs: 809.1 euro
+        Laminaat over: 1.03 m2
+  - testcases:
+    - stdin: |
+        2
+        2
+        1
+      stdout: |
+        Vloeroppervlakte: 5.2 m2
+        Laminaat nodig: 5.62 m2
+        Aantal pakken: 3
+        Prijs: 83.7 euro
+        Laminaat over: 0.98 m2
+  - testcases:
+    - stdin: |
+        6.4
+        4.1
+        3.6
+      stdout: |
+        Vloeroppervlakte: 30.56 m2
+        Laminaat nodig: 33.0 m2
+        Aantal pakken: 16
+        Prijs: 446.4 euro
+        Laminaat over: 2.2 m2
+  - testcases:
+    - stdin: |
+        10.5
+        7.2
+        6
+      stdout: |
+        Vloeroppervlakte: 82.8 m2
+        Laminaat nodig: 89.42 m2
+        Aantal pakken: 41
+        Prijs: 1143.9 euro
+        Laminaat over: 0.78 m2

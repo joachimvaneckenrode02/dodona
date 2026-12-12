@@ -1,0 +1,47 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        vakantie
+      stdout: |
+        v*k*nt*e
+  - testcases:
+    - stdin: |
+        auto
+      stdout: |
+        **to
+  - testcases:
+    - stdin: |
+        school
+      stdout: |
+        sch**l
+  - testcases:
+    - stdin: |
+        ei
+      stdout: |
+        *i
+  - testcases:
+    - stdin: |
+        uitnodiging
+      stdout: |
+        **tn*d*g*ng
+  - testcases:
+    - stdin: |
+        a
+      stdout: |
+        a
+  - testcases:
+    - stdin: |
+        strand
+      stdout: |
+        str*nd
+  - testcases:
+    - stdin: |
+        ooievaar
+      stdout: |
+        ****v**r
+  - testcases:
+    - stdin: |
+        computer
+      stdout: |
+        c*mp*t*r

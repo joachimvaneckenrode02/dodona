@@ -1,0 +1,79 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        182
+        245
+        130
+        310
+        201
+      stdout: |
+        Totaal: 1068 ijsjes
+        Gemiddelde: 213.6 ijsjes
+        Dagen boven het gemiddelde: 2
+  - testcases:
+    - stdin: |
+        1
+        95
+      stdout: |
+        Totaal: 95 ijsjes
+        Gemiddelde: 95.0 ijsjes
+        Dagen boven het gemiddelde: 0
+  - testcases:
+    - stdin: |
+        4
+        150
+        150
+        150
+        150
+      stdout: |
+        Totaal: 600 ijsjes
+        Gemiddelde: 150.0 ijsjes
+        Dagen boven het gemiddelde: 0
+  - testcases:
+    - stdin: |
+        7
+        62
+        218
+        194
+        201
+        45
+        356
+        188
+      stdout: |
+        Totaal: 1264 ijsjes
+        Gemiddelde: 180.6 ijsjes
+        Dagen boven het gemiddelde: 5
+  - testcases:
+    - stdin: |
+        3
+        100
+        101
+        103
+      stdout: |
+        Totaal: 304 ijsjes
+        Gemiddelde: 101.3 ijsjes
+        Dagen boven het gemiddelde: 1
+  - testcases:
+    - stdin: |
+        6
+        900
+        40
+        30
+        20
+        10
+        50
+      stdout: |
+        Totaal: 1050 ijsjes
+        Gemiddelde: 175.0 ijsjes
+        Dagen boven het gemiddelde: 1
+  - testcases:
+    - stdin: |
+        2
+        299
+        300
+      stdout: |
+        Totaal: 599 ijsjes
+        Gemiddelde: 299.5 ijsjes
+        Dagen boven het gemiddelde: 1

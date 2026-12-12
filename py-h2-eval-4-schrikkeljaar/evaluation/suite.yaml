@@ -1,0 +1,52 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        2028
+      stdout: |
+        2028 is een schrikkeljaar en telt 366 dagen.
+  - testcases:
+    - stdin: |
+        2027
+      stdout: |
+        2027 is geen schrikkeljaar en telt 365 dagen.
+  - testcases:
+    - stdin: |
+        1900
+      stdout: |
+        1900 is geen schrikkeljaar en telt 365 dagen.
+  - testcases:
+    - stdin: |
+        2000
+      stdout: |
+        2000 is een schrikkeljaar en telt 366 dagen.
+  - testcases:
+    - stdin: |
+        2100
+      stdout: |
+        2100 is geen schrikkeljaar en telt 365 dagen.
+  - testcases:
+    - stdin: |
+        2400
+      stdout: |
+        2400 is een schrikkeljaar en telt 366 dagen.
+  - testcases:
+    - stdin: |
+        1996
+      stdout: |
+        1996 is een schrikkeljaar en telt 366 dagen.
+  - testcases:
+    - stdin: |
+        2026
+      stdout: |
+        2026 is geen schrikkeljaar en telt 365 dagen.
+  - testcases:
+    - stdin: |
+        1600
+      stdout: |
+        1600 is een schrikkeljaar en telt 366 dagen.
+  - testcases:
+    - stdin: |
+        1700
+      stdout: |
+        1700 is geen schrikkeljaar en telt 365 dagen.

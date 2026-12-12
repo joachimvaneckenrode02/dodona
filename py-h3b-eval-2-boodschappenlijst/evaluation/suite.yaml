@@ -1,0 +1,52 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        3
+        melk
+        brood
+        kaas
+      stdout: |
+        ['melk', 'brood', 'kaas']
+        Eerste: melk
+        Laatste: kaas
+  - testcases:
+    - stdin: |
+        1
+        water
+      stdout: |
+        ['water']
+        Eerste: water
+        Laatste: water
+  - testcases:
+    - stdin: |
+        5
+        appels
+        rijst
+        kip
+        yoghurt
+        thee
+      stdout: |
+        ['appels', 'rijst', 'kip', 'yoghurt', 'thee']
+        Eerste: appels
+        Laatste: thee
+  - testcases:
+    - stdin: |
+        2
+        zout
+        peper
+      stdout: |
+        ['zout', 'peper']
+        Eerste: zout
+        Laatste: peper
+  - testcases:
+    - stdin: |
+        4
+        eieren
+        boter
+        meel
+        suiker
+      stdout: |
+        ['eieren', 'boter', 'meel', 'suiker']
+        Eerste: eieren
+        Laatste: suiker

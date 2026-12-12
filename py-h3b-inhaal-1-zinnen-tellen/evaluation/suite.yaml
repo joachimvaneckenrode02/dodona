@@ -1,0 +1,50 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        Hallo! Hoe gaat het? Met mij gaat het goed.
+      stdout: |
+        Zinnen: 3
+        Andere tekens: 40
+  - testcases:
+    - stdin: |
+        Kom.
+      stdout: |
+        Zinnen: 1
+        Andere tekens: 3
+  - testcases:
+    - stdin: |
+        Wat een dag
+      stdout: |
+        Zinnen: 0
+        Andere tekens: 11
+  - testcases:
+    - stdin: |
+        Nee! Echt? Ja. Wauw!
+      stdout: |
+        Zinnen: 4
+        Andere tekens: 16
+  - testcases:
+    - stdin: |
+        ?
+      stdout: |
+        Zinnen: 1
+        Andere tekens: 0
+  - testcases:
+    - stdin: |
+        Python is leuk. Vind je ook niet?
+      stdout: |
+        Zinnen: 2
+        Andere tekens: 31
+  - testcases:
+    - stdin: |
+        Stop, kijk en luister!
+      stdout: |
+        Zinnen: 1
+        Andere tekens: 21
+  - testcases:
+    - stdin: |
+        Hmm, ik twijfel; misschien...
+      stdout: |
+        Zinnen: 3
+        Andere tekens: 26

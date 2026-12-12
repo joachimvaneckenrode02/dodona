@@ -1,0 +1,56 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        ZBRRRSSZ
+      stdout: |
+        Weer: R
+        Dagen: 3
+  - testcases:
+    - stdin: |
+        SSZBBRRZ
+      stdout: |
+        Weer: S
+        Dagen: 2
+  - testcases:
+    - stdin: |
+        ZBRS
+      stdout: |
+        Weer: Z
+        Dagen: 1
+  - testcases:
+    - stdin: |
+        ZZZZZZ
+      stdout: |
+        Weer: Z
+        Dagen: 6
+  - testcases:
+    - stdin: |
+        R
+      stdout: |
+        Weer: R
+        Dagen: 1
+  - testcases:
+    - stdin: |
+        BZSSSRRRRZBBBBS
+      stdout: |
+        Weer: R
+        Dagen: 4
+  - testcases:
+    - stdin: |
+        RZSSZBZZZB
+      stdout: |
+        Weer: Z
+        Dagen: 3
+  - testcases:
+    - stdin: |
+        ZZBBRRSSSS
+      stdout: |
+        Weer: S
+        Dagen: 4
+  - testcases:
+    - stdin: |
+        SRBZZRBBBZZZSSS
+      stdout: |
+        Weer: B
+        Dagen: 3

@@ -1,0 +1,56 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        ACGGGTTA
+      stdout: |
+        Letter: G
+        Lengte: 3
+  - testcases:
+    - stdin: |
+        TTACCGGA
+      stdout: |
+        Letter: T
+        Lengte: 2
+  - testcases:
+    - stdin: |
+        ACGT
+      stdout: |
+        Letter: A
+        Lengte: 1
+  - testcases:
+    - stdin: |
+        AAAAAA
+      stdout: |
+        Letter: A
+        Lengte: 6
+  - testcases:
+    - stdin: |
+        G
+      stdout: |
+        Letter: G
+        Lengte: 1
+  - testcases:
+    - stdin: |
+        CATTTGGGGACCCCT
+      stdout: |
+        Letter: G
+        Lengte: 4
+  - testcases:
+    - stdin: |
+        GATTACAAAC
+      stdout: |
+        Letter: A
+        Lengte: 3
+  - testcases:
+    - stdin: |
+        AACCGGTTTT
+      stdout: |
+        Letter: T
+        Lengte: 4
+  - testcases:
+    - stdin: |
+        TGCAAGCCCAAATTT
+      stdout: |
+        Letter: C
+        Lengte: 3

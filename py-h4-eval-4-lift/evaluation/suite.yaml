@@ -1,0 +1,90 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        300
+        80
+        65
+        72
+        90
+        55
+        0
+      stdout: |
+        Personen in de lift: 3
+        Totaal gewicht: 217 kg
+        De lift is vol.
+  - testcases:
+    - stdin: |
+        400
+        80
+        65
+        72
+        0
+      stdout: |
+        Personen in de lift: 3
+        Totaal gewicht: 217 kg
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        150
+        70
+        80
+        0
+      stdout: |
+        Personen in de lift: 2
+        Totaal gewicht: 150 kg
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        150
+        70
+        80
+        1
+        0
+      stdout: |
+        Personen in de lift: 2
+        Totaal gewicht: 150 kg
+        De lift is vol.
+  - testcases:
+    - stdin: |
+        100
+        120
+        0
+      stdout: |
+        Personen in de lift: 0
+        Totaal gewicht: 0 kg
+        De lift is vol.
+  - testcases:
+    - stdin: |
+        630
+        0
+      stdout: |
+        Personen in de lift: 0
+        Totaal gewicht: 0 kg
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        225
+        75
+        75
+        75
+        75
+        0
+      stdout: |
+        Personen in de lift: 3
+        Totaal gewicht: 225 kg
+        De lift is vol.
+  - testcases:
+    - stdin: |
+        500
+        95
+        102
+        88
+        110
+        99
+        60
+        0
+      stdout: |
+        Personen in de lift: 5
+        Totaal gewicht: 494 kg
+        De lift is vol.

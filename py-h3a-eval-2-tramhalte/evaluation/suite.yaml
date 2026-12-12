@@ -1,0 +1,68 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        7
+        12
+      stdout: |
+        Vertrek om 7 min
+        Vertrek om 19 min
+        Vertrek om 31 min
+        Vertrek om 43 min
+        Vertrek om 55 min
+        Aantal trams: 5
+  - testcases:
+    - stdin: |
+        0
+        20
+      stdout: |
+        Vertrek om 0 min
+        Vertrek om 20 min
+        Vertrek om 40 min
+        Aantal trams: 3
+  - testcases:
+    - stdin: |
+        55
+        10
+      stdout: |
+        Vertrek om 55 min
+        Aantal trams: 1
+  - testcases:
+    - stdin: |
+        3
+        19
+      stdout: |
+        Vertrek om 3 min
+        Vertrek om 22 min
+        Vertrek om 41 min
+        Aantal trams: 3
+  - testcases:
+    - stdin: |
+        0
+        15
+      stdout: |
+        Vertrek om 0 min
+        Vertrek om 15 min
+        Vertrek om 30 min
+        Vertrek om 45 min
+        Aantal trams: 4
+  - testcases:
+    - stdin: |
+        4
+        8
+      stdout: |
+        Vertrek om 4 min
+        Vertrek om 12 min
+        Vertrek om 20 min
+        Vertrek om 28 min
+        Vertrek om 36 min
+        Vertrek om 44 min
+        Vertrek om 52 min
+        Aantal trams: 7
+  - testcases:
+    - stdin: |
+        59
+        1
+      stdout: |
+        Vertrek om 59 min
+        Aantal trams: 1

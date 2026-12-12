@@ -1,0 +1,75 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        20
+        180
+      stdout: |
+        Na 1 uur: 320.0 mg
+        Na 2 uur: 256.0 mg
+        Na 3 uur: 204.8 mg
+        Na 4 uur: 163.84 mg
+        Onder de grens na 4 uur.
+  - testcases:
+    - stdin: |
+        10
+        280
+      stdout: |
+        Na 1 uur: 360.0 mg
+        Na 2 uur: 324.0 mg
+        Na 3 uur: 291.6 mg
+        Na 4 uur: 262.44 mg
+        Onder de grens na 4 uur.
+  - testcases:
+    - stdin: |
+        50
+        80
+      stdout: |
+        Na 1 uur: 200.0 mg
+        Na 2 uur: 100.0 mg
+        Na 3 uur: 50.0 mg
+        Onder de grens na 3 uur.
+  - testcases:
+    - stdin: |
+        7.5
+        240
+      stdout: |
+        Na 1 uur: 370.0 mg
+        Na 2 uur: 342.25 mg
+        Na 3 uur: 316.58 mg
+        Na 4 uur: 292.84 mg
+        Na 5 uur: 270.87 mg
+        Na 6 uur: 250.56 mg
+        Na 7 uur: 231.77 mg
+        Onder de grens na 7 uur.
+  - testcases:
+    - stdin: |
+        35
+        256
+      stdout: |
+        Na 1 uur: 260.0 mg
+        Na 2 uur: 169.0 mg
+        Onder de grens na 2 uur.
+  - testcases:
+    - stdin: |
+        12
+        120
+      stdout: |
+        Na 1 uur: 352.0 mg
+        Na 2 uur: 309.76 mg
+        Na 3 uur: 272.59 mg
+        Na 4 uur: 239.88 mg
+        Na 5 uur: 211.09 mg
+        Na 6 uur: 185.76 mg
+        Na 7 uur: 163.47 mg
+        Na 8 uur: 143.85 mg
+        Na 9 uur: 126.59 mg
+        Na 10 uur: 111.4 mg
+        Onder de grens na 10 uur.
+  - testcases:
+    - stdin: |
+        99
+        20
+      stdout: |
+        Na 1 uur: 4.0 mg
+        Onder de grens na 1 uur.

@@ -1,0 +1,70 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        83.5
+        97
+        91.2
+        94.1
+      stdout: |
+        Hoogste toren: 97.0 cm
+        Team: 2
+  - testcases:
+    - stdin: |
+        1
+        60.5
+      stdout: |
+        Hoogste toren: 60.5 cm
+        Team: 1
+  - testcases:
+    - stdin: |
+        3
+        110.2
+        104.5
+        108
+      stdout: |
+        Hoogste toren: 110.2 cm
+        Team: 1
+  - testcases:
+    - stdin: |
+        5
+        42
+        44.5
+        46
+        48.5
+        51.5
+      stdout: |
+        Hoogste toren: 51.5 cm
+        Team: 5
+  - testcases:
+    - stdin: |
+        4
+        75
+        88.5
+        88.5
+        80
+      stdout: |
+        Hoogste toren: 88.5 cm
+        Team: 2
+  - testcases:
+    - stdin: |
+        6
+        120.5
+        119
+        120.5
+        120
+        99.5
+        120.5
+      stdout: |
+        Hoogste toren: 120.5 cm
+        Team: 1
+  - testcases:
+    - stdin: |
+        3
+        62.5
+        70
+        70
+      stdout: |
+        Hoogste toren: 70.0 cm
+        Team: 2

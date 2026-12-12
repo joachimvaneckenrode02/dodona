@@ -1,0 +1,71 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        1000
+        300
+      stdout: |
+        Dag 1 - 300 euro
+        Dag 2 - 600 euro
+        Dag 3 - 900 euro
+        Dag 4 - 1200 euro
+        Aantal dagen: 4
+  - testcases:
+    - stdin: |
+        900
+        300
+      stdout: |
+        Dag 1 - 300 euro
+        Dag 2 - 600 euro
+        Dag 3 - 900 euro
+        Aantal dagen: 3
+  - testcases:
+    - stdin: |
+        450
+        500
+      stdout: |
+        Dag 1 - 500 euro
+        Aantal dagen: 1
+  - testcases:
+    - stdin: |
+        2500
+        350
+      stdout: |
+        Dag 1 - 350 euro
+        Dag 2 - 700 euro
+        Dag 3 - 1050 euro
+        Dag 4 - 1400 euro
+        Dag 5 - 1750 euro
+        Dag 6 - 2100 euro
+        Dag 7 - 2450 euro
+        Dag 8 - 2800 euro
+        Aantal dagen: 8
+  - testcases:
+    - stdin: |
+        1200
+        150
+      stdout: |
+        Dag 1 - 150 euro
+        Dag 2 - 300 euro
+        Dag 3 - 450 euro
+        Dag 4 - 600 euro
+        Dag 5 - 750 euro
+        Dag 6 - 900 euro
+        Dag 7 - 1050 euro
+        Dag 8 - 1200 euro
+        Aantal dagen: 8
+  - testcases:
+    - stdin: |
+        9
+        1
+      stdout: |
+        Dag 1 - 1 euro
+        Dag 2 - 2 euro
+        Dag 3 - 3 euro
+        Dag 4 - 4 euro
+        Dag 5 - 5 euro
+        Dag 6 - 6 euro
+        Dag 7 - 7 euro
+        Dag 8 - 8 euro
+        Dag 9 - 9 euro
+        Aantal dagen: 9

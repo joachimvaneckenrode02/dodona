@@ -1,0 +1,72 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        31.5
+        38
+        27.5
+      stdout: |
+        Plaats 1: Geel
+        Plaats 2: Rood
+        Plaats 3: Blauw
+        Verschil: 10.5 punten
+  - testcases:
+    - stdin: |
+        44
+        40.5
+        39
+      stdout: |
+        Plaats 1: Rood
+        Plaats 2: Geel
+        Plaats 3: Blauw
+        Verschil: 5.0 punten
+  - testcases:
+    - stdin: |
+        42
+        35.5
+        37
+      stdout: |
+        Plaats 1: Rood
+        Plaats 2: Blauw
+        Plaats 3: Geel
+        Verschil: 6.5 punten
+  - testcases:
+    - stdin: |
+        20
+        24.5
+        29
+      stdout: |
+        Plaats 1: Blauw
+        Plaats 2: Geel
+        Plaats 3: Rood
+        Verschil: 9.0 punten
+  - testcases:
+    - stdin: |
+        33
+        30.5
+        36
+      stdout: |
+        Plaats 1: Blauw
+        Plaats 2: Rood
+        Plaats 3: Geel
+        Verschil: 5.5 punten
+  - testcases:
+    - stdin: |
+        28.25
+        31.75
+        30
+      stdout: |
+        Plaats 1: Geel
+        Plaats 2: Blauw
+        Plaats 3: Rood
+        Verschil: 3.5 punten
+  - testcases:
+    - stdin: |
+        10
+        10.5
+        11
+      stdout: |
+        Plaats 1: Blauw
+        Plaats 2: Geel
+        Plaats 3: Rood
+        Verschil: 1.0 punten

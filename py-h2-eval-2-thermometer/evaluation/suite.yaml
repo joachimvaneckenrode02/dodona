@@ -1,0 +1,47 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        18.5
+      stdout: |
+        Het is aangenaam.
+  - testcases:
+    - stdin: |
+        -3
+      stdout: |
+        Het vriest.
+  - testcases:
+    - stdin: |
+        0
+      stdout: |
+        Het is koud.
+  - testcases:
+    - stdin: |
+        14.9
+      stdout: |
+        Het is koud.
+  - testcases:
+    - stdin: |
+        15
+      stdout: |
+        Het is aangenaam.
+  - testcases:
+    - stdin: |
+        25
+      stdout: |
+        Het is warm.
+  - testcases:
+    - stdin: |
+        24.9
+      stdout: |
+        Het is aangenaam.
+  - testcases:
+    - stdin: |
+        31.2
+      stdout: |
+        Het is warm.
+  - testcases:
+    - stdin: |
+        -0.1
+      stdout: |
+        Het vriest.

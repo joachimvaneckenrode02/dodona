@@ -1,0 +1,90 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        200
+        45
+        42
+        48
+        61
+        39
+        0
+      stdout: |
+        Voertuigen aan boord: 4
+        Totale lengte: 196 dm
+        De boot is vol.
+  - testcases:
+    - stdin: |
+        300
+        45
+        42
+        48
+        0
+      stdout: |
+        Voertuigen aan boord: 3
+        Totale lengte: 135 dm
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        100
+        45
+        55
+        0
+      stdout: |
+        Voertuigen aan boord: 2
+        Totale lengte: 100 dm
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        100
+        45
+        55
+        1
+        0
+      stdout: |
+        Voertuigen aan boord: 2
+        Totale lengte: 100 dm
+        De boot is vol.
+  - testcases:
+    - stdin: |
+        80
+        120
+        0
+      stdout: |
+        Voertuigen aan boord: 0
+        Totale lengte: 0 dm
+        De boot is vol.
+  - testcases:
+    - stdin: |
+        630
+        0
+      stdout: |
+        Voertuigen aan boord: 0
+        Totale lengte: 0 dm
+        Iedereen kan mee.
+  - testcases:
+    - stdin: |
+        150
+        50
+        50
+        50
+        50
+        0
+      stdout: |
+        Voertuigen aan boord: 3
+        Totale lengte: 150 dm
+        De boot is vol.
+  - testcases:
+    - stdin: |
+        400
+        45
+        120
+        38
+        110
+        49
+        60
+        0
+      stdout: |
+        Voertuigen aan boord: 5
+        Totale lengte: 362 dm
+        De boot is vol.

@@ -1,0 +1,68 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        4
+        2.5
+      stdout: |
+        Te schilderen: 41.5 m2
+        Verf nodig: 8.3 liter
+        Aantal potten: 4
+        Prijs: 131.8 euro
+        Verf over: 1.7 liter
+  - testcases:
+    - stdin: |
+        3.2
+        2.9
+        2.4
+      stdout: |
+        Te schilderen: 25.78 m2
+        Verf nodig: 5.16 liter
+        Aantal potten: 3
+        Prijs: 98.85 euro
+        Verf over: 2.34 liter
+  - testcases:
+    - stdin: |
+        8
+        6.5
+        2.7
+      stdout: |
+        Te schilderen: 74.8 m2
+        Verf nodig: 14.96 liter
+        Aantal potten: 6
+        Prijs: 197.7 euro
+        Verf over: 0.04 liter
+  - testcases:
+    - stdin: |
+        2
+        2
+        2.3
+      stdout: |
+        Te schilderen: 14.9 m2
+        Verf nodig: 2.98 liter
+        Aantal potten: 2
+        Prijs: 65.9 euro
+        Verf over: 2.02 liter
+  - testcases:
+    - stdin: |
+        6.4
+        4.1
+        2.6
+      stdout: |
+        Te schilderen: 51.1 m2
+        Verf nodig: 10.22 liter
+        Aantal potten: 5
+        Prijs: 164.75 euro
+        Verf over: 2.28 liter
+  - testcases:
+    - stdin: |
+        10.5
+        7.2
+        3
+      stdout: |
+        Te schilderen: 102.7 m2
+        Verf nodig: 20.54 liter
+        Aantal potten: 9
+        Prijs: 296.55 euro
+        Verf over: 1.96 liter

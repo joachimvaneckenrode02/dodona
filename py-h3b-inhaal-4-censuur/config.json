@@ -1,0 +1,17 @@
+{
+  "description": {
+    "names": {
+      "nl": "Censuur"
+    }
+  },
+  "evaluation": {
+    "judge": "tested",
+    "plan_name": "suite.yaml"
+  },
+  "programming_language": "python",
+  "labels": [
+    "python",
+    "hoofdstuk 3",
+    "gemiddeld"
+  ]
+}

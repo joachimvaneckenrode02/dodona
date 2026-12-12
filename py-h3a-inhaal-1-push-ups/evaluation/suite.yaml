@@ -1,0 +1,76 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        8
+      stdout: |
+        Dag 1 - 8 push-ups
+        Dag 2 - 11 push-ups
+        Dag 3 - 14 push-ups
+        Dag 4 - 17 push-ups
+        Totaal: 50 push-ups
+  - testcases:
+    - stdin: |
+        1
+        20
+      stdout: |
+        Dag 1 - 20 push-ups
+        Totaal: 20 push-ups
+  - testcases:
+    - stdin: |
+        6
+        2
+      stdout: |
+        Dag 1 - 2 push-ups
+        Dag 2 - 5 push-ups
+        Dag 3 - 8 push-ups
+        Dag 4 - 11 push-ups
+        Dag 5 - 14 push-ups
+        Dag 6 - 17 push-ups
+        Totaal: 57 push-ups
+  - testcases:
+    - stdin: |
+        10
+        5
+      stdout: |
+        Dag 1 - 5 push-ups
+        Dag 2 - 8 push-ups
+        Dag 3 - 11 push-ups
+        Dag 4 - 14 push-ups
+        Dag 5 - 17 push-ups
+        Dag 6 - 20 push-ups
+        Dag 7 - 23 push-ups
+        Dag 8 - 26 push-ups
+        Dag 9 - 29 push-ups
+        Dag 10 - 32 push-ups
+        Totaal: 185 push-ups
+  - testcases:
+    - stdin: |
+        3
+        0
+      stdout: |
+        Dag 1 - 0 push-ups
+        Dag 2 - 3 push-ups
+        Dag 3 - 6 push-ups
+        Totaal: 9 push-ups
+  - testcases:
+    - stdin: |
+        14
+        10
+      stdout: |
+        Dag 1 - 10 push-ups
+        Dag 2 - 13 push-ups
+        Dag 3 - 16 push-ups
+        Dag 4 - 19 push-ups
+        Dag 5 - 22 push-ups
+        Dag 6 - 25 push-ups
+        Dag 7 - 28 push-ups
+        Dag 8 - 31 push-ups
+        Dag 9 - 34 push-ups
+        Dag 10 - 37 push-ups
+        Dag 11 - 40 push-ups
+        Dag 12 - 43 push-ups
+        Dag 13 - 46 push-ups
+        Dag 14 - 49 push-ups
+        Totaal: 413 push-ups

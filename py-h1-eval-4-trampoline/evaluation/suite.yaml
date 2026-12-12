@@ -1,0 +1,44 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        3.8
+      stdout: |
+        Oppervlakte: 11.34 m2
+        Omtrek: 11.94 m
+        Aantal palen: 8
+  - testcases:
+    - stdin: |
+        2.44
+      stdout: |
+        Oppervlakte: 4.68 m2
+        Omtrek: 7.67 m
+        Aantal palen: 6
+  - testcases:
+    - stdin: |
+        4.3
+      stdout: |
+        Oppervlakte: 14.52 m2
+        Omtrek: 13.51 m
+        Aantal palen: 10
+  - testcases:
+    - stdin: |
+        1
+      stdout: |
+        Oppervlakte: 0.79 m2
+        Omtrek: 3.14 m
+        Aantal palen: 3
+  - testcases:
+    - stdin: |
+        3.05
+      stdout: |
+        Oppervlakte: 7.31 m2
+        Omtrek: 9.58 m
+        Aantal palen: 7
+  - testcases:
+    - stdin: |
+        4.88
+      stdout: |
+        Oppervlakte: 18.7 m2
+        Omtrek: 15.33 m
+        Aantal palen: 11

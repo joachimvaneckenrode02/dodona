@@ -1,0 +1,32 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        17
+      stdout: |
+        Je mag dit spel kopen.
+  - testcases:
+    - stdin: |
+        13
+      stdout: |
+        Je moet nog 3 jaar wachten.
+  - testcases:
+    - stdin: |
+        16
+      stdout: |
+        Je mag dit spel kopen.
+  - testcases:
+    - stdin: |
+        15
+      stdout: |
+        Je moet nog 1 jaar wachten.
+  - testcases:
+    - stdin: |
+        42
+      stdout: |
+        Je mag dit spel kopen.
+  - testcases:
+    - stdin: |
+        9
+      stdout: |
+        Je moet nog 7 jaar wachten.

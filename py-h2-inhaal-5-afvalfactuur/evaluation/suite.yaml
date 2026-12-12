@@ -1,0 +1,62 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        163
+      stdout: |
+        Te betalen: 54.45 euro
+  - testcases:
+    - stdin: |
+        3
+        200
+      stdout: |
+        Te betalen: 67.5 euro
+  - testcases:
+    - stdin: |
+        2
+        260
+      stdout: |
+        Te betalen: 111.0 euro
+  - testcases:
+    - stdin: |
+        1
+        50
+      stdout: |
+        Te betalen: 37.5 euro
+  - testcases:
+    - stdin: |
+        1
+        51
+      stdout: |
+        Te betalen: 37.8 euro
+  - testcases:
+    - stdin: |
+        5
+        500
+      stdout: |
+        Te betalen: 142.5 euro
+  - testcases:
+    - stdin: |
+        5
+        501
+      stdout: |
+        Te betalen: 143.1 euro
+  - testcases:
+    - stdin: |
+        2
+        0
+      stdout: |
+        Te betalen: 30.0 euro
+  - testcases:
+    - stdin: |
+        6
+        688
+      stdout: |
+        Te betalen: 217.8 euro
+  - testcases:
+    - stdin: |
+        3
+        300
+      stdout: |
+        Te betalen: 97.5 euro

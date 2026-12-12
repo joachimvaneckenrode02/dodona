@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 130" font-family="Helvetica, Arial, sans-serif" font-size="15">
+<rect width="100%" height="100%" rx="10" fill="#fbf7f2"/>
+<rect x="24" y="20" width="96" height="90" rx="14" fill="#8a6a4a"/>
+<text x="72" y="84" text-anchor="middle" font-size="52">🪑</text>
+<text x="150" y="52" fill="#2b2b2b" font-size="24" font-weight="bold">Ronde tafel</text>
+<text x="696" y="40" text-anchor="end" fill="#d39a2c" font-size="13" font-weight="bold">● ● ○  gemiddeld</text>
+<rect x="150" y="78" width="64" height="28" rx="14" fill="#fff" stroke="#d9cfc2"/><text x="182" y="97" text-anchor="middle" fill="#4a4a4a" font-size="13">cirkel</text>
+<rect x="224" y="78" width="132" height="28" rx="14" fill="#fff" stroke="#d9cfc2"/><text x="290" y="97" text-anchor="middle" fill="#4a4a4a" font-size="13">0.6 m per stoel</text>
+<rect x="366" y="78" width="178" height="28" rx="14" fill="#fff" stroke="#d9cfc2"/><text x="454" y="97" text-anchor="middle" fill="#4a4a4a" font-size="13">naar beneden afronden</text>
+</svg>

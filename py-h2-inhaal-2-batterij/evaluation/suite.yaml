@@ -1,0 +1,47 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        63.5
+      stdout: |
+        Batterij in orde.
+  - testcases:
+    - stdin: |
+        7
+      stdout: |
+        Laad dringend op!
+  - testcases:
+    - stdin: |
+        10
+      stdout: |
+        Batterij bijna leeg.
+  - testcases:
+    - stdin: |
+        39.9
+      stdout: |
+        Batterij bijna leeg.
+  - testcases:
+    - stdin: |
+        40
+      stdout: |
+        Batterij in orde.
+  - testcases:
+    - stdin: |
+        90
+      stdout: |
+        Batterij vol.
+  - testcases:
+    - stdin: |
+        89.9
+      stdout: |
+        Batterij in orde.
+  - testcases:
+    - stdin: |
+        100
+      stdout: |
+        Batterij vol.
+  - testcases:
+    - stdin: |
+        9.9
+      stdout: |
+        Laad dringend op!

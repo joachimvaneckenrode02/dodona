@@ -1,0 +1,74 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        6
+        10
+      stdout: |
+        Mogelijke worpen: 216
+        Worpen met de juiste som: 27
+        Kans: 12.5 %
+  - testcases:
+    - stdin: |
+        6
+        3
+      stdout: |
+        Mogelijke worpen: 216
+        Worpen met de juiste som: 1
+        Kans: 0.46 %
+  - testcases:
+    - stdin: |
+        4
+        7
+      stdout: |
+        Mogelijke worpen: 64
+        Worpen met de juiste som: 12
+        Kans: 18.75 %
+  - testcases:
+    - stdin: |
+        6
+        19
+      stdout: |
+        Mogelijke worpen: 216
+        Worpen met de juiste som: 0
+        Kans: 0.0 %
+  - testcases:
+    - stdin: |
+        8
+        12
+      stdout: |
+        Mogelijke worpen: 512
+        Worpen met de juiste som: 46
+        Kans: 8.98 %
+  - testcases:
+    - stdin: |
+        6
+        18
+      stdout: |
+        Mogelijke worpen: 216
+        Worpen met de juiste som: 1
+        Kans: 0.46 %
+  - testcases:
+    - stdin: |
+        10
+        16
+      stdout: |
+        Mogelijke worpen: 1000
+        Worpen met de juiste som: 75
+        Kans: 7.5 %
+  - testcases:
+    - stdin: |
+        2
+        4
+      stdout: |
+        Mogelijke worpen: 8
+        Worpen met de juiste som: 3
+        Kans: 37.5 %
+  - testcases:
+    - stdin: |
+        12
+        20
+      stdout: |
+        Mogelijke worpen: 1728
+        Worpen met de juiste som: 108
+        Kans: 6.25 %

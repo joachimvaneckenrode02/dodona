@@ -1,0 +1,117 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        muis
+        24.9
+        toetsenbord
+        59
+        scherm
+        189.5
+        webcam
+        45
+      stdout: |
+        Duurste product: scherm
+        Prijs: 189.5 euro
+        Gemiddelde prijs: 79.6 euro
+        Goedkoper dan het gemiddelde:
+        muis
+        toetsenbord
+        webcam
+  - testcases:
+    - stdin: |
+        1
+        laptop
+        799
+      stdout: |
+        Duurste product: laptop
+        Prijs: 799.0 euro
+        Gemiddelde prijs: 799.0 euro
+        Goedkoper dan het gemiddelde:
+  - testcases:
+    - stdin: |
+        3
+        pen
+        2.5
+        schrift
+        2.5
+        lat
+        2.5
+      stdout: |
+        Duurste product: pen
+        Prijs: 2.5 euro
+        Gemiddelde prijs: 2.5 euro
+        Goedkoper dan het gemiddelde:
+  - testcases:
+    - stdin: |
+        5
+        fiets
+        650
+        helm
+        49.95
+        slot
+        35
+        bel
+        8.5
+        licht
+        650
+      stdout: |
+        Duurste product: fiets
+        Prijs: 650.0 euro
+        Gemiddelde prijs: 278.69 euro
+        Goedkoper dan het gemiddelde:
+        helm
+        slot
+        bel
+  - testcases:
+    - stdin: |
+        2
+        koptelefoon
+        120
+        oplader
+        19.9
+      stdout: |
+        Duurste product: koptelefoon
+        Prijs: 120.0 euro
+        Gemiddelde prijs: 69.95 euro
+        Goedkoper dan het gemiddelde:
+        oplader
+  - testcases:
+    - stdin: |
+        6
+        boek
+        22
+        strip
+        9.5
+        poster
+        12
+        kaart
+        3
+        puzzel
+        22.5
+        spel
+        39.9
+      stdout: |
+        Duurste product: spel
+        Prijs: 39.9 euro
+        Gemiddelde prijs: 18.15 euro
+        Goedkoper dan het gemiddelde:
+        strip
+        poster
+        kaart
+  - testcases:
+    - stdin: |
+        3
+        stoel
+        80
+        tafel
+        150
+        lamp
+        115
+      stdout: |
+        Duurste product: tafel
+        Prijs: 150.0 euro
+        Gemiddelde prijs: 115.0 euro
+        Goedkoper dan het gemiddelde:
+        stoel

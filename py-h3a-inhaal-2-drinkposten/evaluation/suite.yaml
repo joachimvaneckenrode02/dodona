@@ -1,0 +1,73 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        6
+      stdout: |
+        Drinkpost op km 5
+        Drinkpost op km 11
+        Drinkpost op km 17
+        Drinkpost op km 23
+        Drinkpost op km 29
+        Drinkpost op km 35
+        Drinkpost op km 41
+        Aantal drinkposten: 7
+  - testcases:
+    - stdin: |
+        2
+        10
+      stdout: |
+        Drinkpost op km 2
+        Drinkpost op km 12
+        Drinkpost op km 22
+        Drinkpost op km 32
+        Drinkpost op km 42
+        Aantal drinkposten: 5
+  - testcases:
+    - stdin: |
+        40
+        5
+      stdout: |
+        Drinkpost op km 40
+        Aantal drinkposten: 1
+  - testcases:
+    - stdin: |
+        3
+        13
+      stdout: |
+        Drinkpost op km 3
+        Drinkpost op km 16
+        Drinkpost op km 29
+        Drinkpost op km 42
+        Aantal drinkposten: 4
+  - testcases:
+    - stdin: |
+        7
+        7
+      stdout: |
+        Drinkpost op km 7
+        Drinkpost op km 14
+        Drinkpost op km 21
+        Drinkpost op km 28
+        Drinkpost op km 35
+        Drinkpost op km 42
+        Aantal drinkposten: 6
+  - testcases:
+    - stdin: |
+        4
+        8
+      stdout: |
+        Drinkpost op km 4
+        Drinkpost op km 12
+        Drinkpost op km 20
+        Drinkpost op km 28
+        Drinkpost op km 36
+        Aantal drinkposten: 5
+  - testcases:
+    - stdin: |
+        42
+        1
+      stdout: |
+        Drinkpost op km 42
+        Aantal drinkposten: 1

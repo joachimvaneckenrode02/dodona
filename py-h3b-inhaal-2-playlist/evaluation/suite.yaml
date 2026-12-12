@@ -1,0 +1,52 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        3
+        Stromae
+        Angèle
+        Bazart
+      stdout: |
+        ['Stromae', 'Angèle', 'Bazart']
+        Opener: Stromae
+        Afsluiter: Bazart
+  - testcases:
+    - stdin: |
+        1
+        Pommelien
+      stdout: |
+        ['Pommelien']
+        Opener: Pommelien
+        Afsluiter: Pommelien
+  - testcases:
+    - stdin: |
+        5
+        Metejoor
+        Camille
+        Portland
+        Regi
+        Niels
+      stdout: |
+        ['Metejoor', 'Camille', 'Portland', 'Regi', 'Niels']
+        Opener: Metejoor
+        Afsluiter: Niels
+  - testcases:
+    - stdin: |
+        2
+        Oscar
+        Emma
+      stdout: |
+        ['Oscar', 'Emma']
+        Opener: Oscar
+        Afsluiter: Emma
+  - testcases:
+    - stdin: |
+        4
+        Balthazar
+        Tamino
+        Warhola
+        Selah
+      stdout: |
+        ['Balthazar', 'Tamino', 'Warhola', 'Selah']
+        Opener: Balthazar
+        Afsluiter: Selah

@@ -1,0 +1,6 @@
+naam = input("Voornaam: ")
+broodjes = int(input("Aantal broodjes: "))
+prijs = float(input("Prijs broodje: "))
+drankjes = int(input("Aantal drankjes: "))
+totaal = round(broodjes * prijs + drankjes * 1.5, 2)
+print("Dag " + naam + ", je betaalt", totaal, "euro.")

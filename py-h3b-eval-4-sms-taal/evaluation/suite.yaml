@@ -1,0 +1,47 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        vakantie
+      stdout: |
+        vknt
+  - testcases:
+    - stdin: |
+        avond
+      stdout: |
+        avnd
+  - testcases:
+    - stdin: |
+        school
+      stdout: |
+        schl
+  - testcases:
+    - stdin: |
+        ei
+      stdout: |
+        e
+  - testcases:
+    - stdin: |
+        uitnodiging
+      stdout: |
+        utndgng
+  - testcases:
+    - stdin: |
+        a
+      stdout: |
+        a
+  - testcases:
+    - stdin: |
+        strand
+      stdout: |
+        strnd
+  - testcases:
+    - stdin: |
+        ooievaar
+      stdout: |
+        ovr
+  - testcases:
+    - stdin: |
+        computer
+      stdout: |
+        cmptr

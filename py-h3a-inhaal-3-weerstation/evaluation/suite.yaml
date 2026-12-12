@@ -1,0 +1,80 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        2
+        -1.5
+        4
+        0
+        -3
+      stdout: |
+        Vriesdagen: 2
+        Andere dagen: 3
+        Gemiddelde: 0.3
+  - testcases:
+    - stdin: |
+        1
+        -7
+      stdout: |
+        Vriesdagen: 1
+        Andere dagen: 0
+        Gemiddelde: -7.0
+  - testcases:
+    - stdin: |
+        3
+        1.5
+        4
+        7
+      stdout: |
+        Vriesdagen: 0
+        Andere dagen: 3
+        Gemiddelde: 4.2
+  - testcases:
+    - stdin: |
+        4
+        0
+        0
+        0
+        0
+      stdout: |
+        Vriesdagen: 0
+        Andere dagen: 4
+        Gemiddelde: 0.0
+  - testcases:
+    - stdin: |
+        8
+        -3
+        -7.5
+        6
+        1
+        -0.5
+        4
+        9
+        3
+      stdout: |
+        Vriesdagen: 3
+        Andere dagen: 5
+        Gemiddelde: 1.5
+  - testcases:
+    - stdin: |
+        2
+        -10
+        12
+      stdout: |
+        Vriesdagen: 1
+        Andere dagen: 1
+        Gemiddelde: 1.0
+  - testcases:
+    - stdin: |
+        6
+        -0.4
+        0.1
+        -2
+        -8
+        3
+        -6
+      stdout: |
+        Vriesdagen: 4
+        Andere dagen: 2
+        Gemiddelde: -2.2

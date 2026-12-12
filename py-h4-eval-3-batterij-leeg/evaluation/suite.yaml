@@ -1,0 +1,75 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        20
+        45
+      stdout: |
+        Na 1 uur: 80.0 %
+        Na 2 uur: 64.0 %
+        Na 3 uur: 51.2 %
+        Na 4 uur: 40.96 %
+        Onder de grens na 4 uur.
+  - testcases:
+    - stdin: |
+        10
+        70
+      stdout: |
+        Na 1 uur: 90.0 %
+        Na 2 uur: 81.0 %
+        Na 3 uur: 72.9 %
+        Na 4 uur: 65.61 %
+        Onder de grens na 4 uur.
+  - testcases:
+    - stdin: |
+        50
+        20
+      stdout: |
+        Na 1 uur: 50.0 %
+        Na 2 uur: 25.0 %
+        Na 3 uur: 12.5 %
+        Onder de grens na 3 uur.
+  - testcases:
+    - stdin: |
+        7.5
+        60
+      stdout: |
+        Na 1 uur: 92.5 %
+        Na 2 uur: 85.56 %
+        Na 3 uur: 79.15 %
+        Na 4 uur: 73.21 %
+        Na 5 uur: 67.72 %
+        Na 6 uur: 62.64 %
+        Na 7 uur: 57.94 %
+        Onder de grens na 7 uur.
+  - testcases:
+    - stdin: |
+        35
+        64
+      stdout: |
+        Na 1 uur: 65.0 %
+        Na 2 uur: 42.25 %
+        Onder de grens na 2 uur.
+  - testcases:
+    - stdin: |
+        12
+        30
+      stdout: |
+        Na 1 uur: 88.0 %
+        Na 2 uur: 77.44 %
+        Na 3 uur: 68.15 %
+        Na 4 uur: 59.97 %
+        Na 5 uur: 52.77 %
+        Na 6 uur: 46.44 %
+        Na 7 uur: 40.87 %
+        Na 8 uur: 35.96 %
+        Na 9 uur: 31.65 %
+        Na 10 uur: 27.85 %
+        Onder de grens na 10 uur.
+  - testcases:
+    - stdin: |
+        99
+        5
+      stdout: |
+        Na 1 uur: 1.0 %
+        Onder de grens na 1 uur.

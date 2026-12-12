@@ -1,0 +1,42 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        Emma
+        2
+        3.5
+        3
+      stdout: |
+        Dag Emma, je betaalt 11.5 euro.
+  - testcases:
+    - stdin: |
+        Lars
+        1
+        4.2
+        0
+      stdout: |
+        Dag Lars, je betaalt 4.2 euro.
+  - testcases:
+    - stdin: |
+        Yasmine
+        0
+        3.75
+        2
+      stdout: |
+        Dag Yasmine, je betaalt 3.0 euro.
+  - testcases:
+    - stdin: |
+        Bo
+        5
+        2.95
+        5
+      stdout: |
+        Dag Bo, je betaalt 22.25 euro.
+  - testcases:
+    - stdin: |
+        Anne-Sophie
+        12
+        3.1
+        7
+      stdout: |
+        Dag Anne-Sophie, je betaalt 47.7 euro.

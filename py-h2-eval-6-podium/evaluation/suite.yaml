@@ -1,0 +1,72 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        52.4
+        51.9
+        53.3
+      stdout: |
+        Goud: Bram
+        Zilver: Arno
+        Brons: Cas
+        Verschil: 1.4 s
+  - testcases:
+    - stdin: |
+        49.8
+        50.3
+        51
+      stdout: |
+        Goud: Arno
+        Zilver: Bram
+        Brons: Cas
+        Verschil: 1.2 s
+  - testcases:
+    - stdin: |
+        50
+        52.7
+        51.2
+      stdout: |
+        Goud: Arno
+        Zilver: Cas
+        Brons: Bram
+        Verschil: 2.7 s
+  - testcases:
+    - stdin: |
+        55.1
+        54
+        53.6
+      stdout: |
+        Goud: Cas
+        Zilver: Bram
+        Brons: Arno
+        Verschil: 1.5 s
+  - testcases:
+    - stdin: |
+        51.5
+        53
+        50.9
+      stdout: |
+        Goud: Cas
+        Zilver: Arno
+        Brons: Bram
+        Verschil: 2.1 s
+  - testcases:
+    - stdin: |
+        53.25
+        51.75
+        52
+      stdout: |
+        Goud: Bram
+        Zilver: Cas
+        Brons: Arno
+        Verschil: 1.5 s
+  - testcases:
+    - stdin: |
+        60
+        59.9
+        59.8
+      stdout: |
+        Goud: Cas
+        Zilver: Bram
+        Brons: Arno
+        Verschil: 0.2 s

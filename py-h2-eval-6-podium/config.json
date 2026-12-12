@@ -1,0 +1,17 @@
+{
+  "description": {
+    "names": {
+      "nl": "Podium"
+    }
+  },
+  "evaluation": {
+    "judge": "tested",
+    "plan_name": "suite.yaml"
+  },
+  "programming_language": "python",
+  "labels": [
+    "python",
+    "hoofdstuk 2",
+    "moeilijk"
+  ]
+}

@@ -1,0 +1,72 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        9875
+      stdout: |
+        9875 -> 29
+        29 -> 11
+        11 -> 2
+        Eindcijfer: 2
+        Aantal stappen: 3
+  - testcases:
+    - stdin: |
+        7
+      stdout: |
+        Eindcijfer: 7
+        Aantal stappen: 0
+  - testcases:
+    - stdin: |
+        10
+      stdout: |
+        10 -> 1
+        Eindcijfer: 1
+        Aantal stappen: 1
+  - testcases:
+    - stdin: |
+        99
+      stdout: |
+        99 -> 18
+        18 -> 9
+        Eindcijfer: 9
+        Aantal stappen: 2
+  - testcases:
+    - stdin: |
+        123456789
+      stdout: |
+        123456789 -> 45
+        45 -> 9
+        Eindcijfer: 9
+        Aantal stappen: 2
+  - testcases:
+    - stdin: |
+        199
+      stdout: |
+        199 -> 19
+        19 -> 10
+        10 -> 1
+        Eindcijfer: 1
+        Aantal stappen: 3
+  - testcases:
+    - stdin: |
+        1000000
+      stdout: |
+        1000000 -> 1
+        Eindcijfer: 1
+        Aantal stappen: 1
+  - testcases:
+    - stdin: |
+        68
+      stdout: |
+        68 -> 14
+        14 -> 5
+        Eindcijfer: 5
+        Aantal stappen: 2
+  - testcases:
+    - stdin: |
+        999999999999
+      stdout: |
+        999999999999 -> 108
+        108 -> 9
+        Eindcijfer: 9
+        Aantal stappen: 2

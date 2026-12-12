@@ -1,0 +1,50 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        41
+        39.5
+        43
+      stdout: |
+        Gemiddelde tijd: 41.2 s
+        Snelheid: 1.2 m/s
+  - testcases:
+    - stdin: |
+        50
+        50
+        50
+      stdout: |
+        Gemiddelde tijd: 50.0 s
+        Snelheid: 1.0 m/s
+  - testcases:
+    - stdin: |
+        31.4
+        32
+        30.9
+      stdout: |
+        Gemiddelde tijd: 31.4 s
+        Snelheid: 1.6 m/s
+  - testcases:
+    - stdin: |
+        62
+        58.5
+        66
+      stdout: |
+        Gemiddelde tijd: 62.2 s
+        Snelheid: 0.8 m/s
+  - testcases:
+    - stdin: |
+        25
+        27
+        29.5
+      stdout: |
+        Gemiddelde tijd: 27.2 s
+        Snelheid: 1.8 m/s
+  - testcases:
+    - stdin: |
+        44
+        47
+        48
+      stdout: |
+        Gemiddelde tijd: 46.3 s
+        Snelheid: 1.1 m/s

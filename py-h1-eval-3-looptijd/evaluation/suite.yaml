@@ -1,0 +1,44 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        12307
+        42195
+      stdout: |
+        Tijd: 3 u 25 min 7 s
+        Snelheid: 12.3 km/u
+  - testcases:
+    - stdin: |
+        1500
+        5000
+      stdout: |
+        Tijd: 0 u 25 min 0 s
+        Snelheid: 12.0 km/u
+  - testcases:
+    - stdin: |
+        3600
+        10000
+      stdout: |
+        Tijd: 1 u 0 min 0 s
+        Snelheid: 10.0 km/u
+  - testcases:
+    - stdin: |
+        59
+        400
+      stdout: |
+        Tijd: 0 u 0 min 59 s
+        Snelheid: 24.4 km/u
+  - testcases:
+    - stdin: |
+        7325
+        21100
+      stdout: |
+        Tijd: 2 u 2 min 5 s
+        Snelheid: 10.4 km/u
+  - testcases:
+    - stdin: |
+        86399
+        100000
+      stdout: |
+        Tijd: 23 u 59 min 59 s
+        Snelheid: 4.2 km/u

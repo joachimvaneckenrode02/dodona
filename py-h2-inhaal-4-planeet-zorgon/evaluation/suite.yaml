@@ -1,0 +1,52 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        3015
+      stdout: |
+        3015 is een lang jaar en telt 421 dagen.
+  - testcases:
+    - stdin: |
+        3017
+      stdout: |
+        3017 is geen lang jaar en telt 420 dagen.
+  - testcases:
+    - stdin: |
+        3050
+      stdout: |
+        3050 is geen lang jaar en telt 420 dagen.
+  - testcases:
+    - stdin: |
+        3250
+      stdout: |
+        3250 is een lang jaar en telt 421 dagen.
+  - testcases:
+    - stdin: |
+        3100
+      stdout: |
+        3100 is geen lang jaar en telt 420 dagen.
+  - testcases:
+    - stdin: |
+        3500
+      stdout: |
+        3500 is een lang jaar en telt 421 dagen.
+  - testcases:
+    - stdin: |
+        2995
+      stdout: |
+        2995 is een lang jaar en telt 421 dagen.
+  - testcases:
+    - stdin: |
+        3001
+      stdout: |
+        3001 is geen lang jaar en telt 420 dagen.
+  - testcases:
+    - stdin: |
+        3750
+      stdout: |
+        3750 is een lang jaar en telt 421 dagen.
+  - testcases:
+    - stdin: |
+        3150
+      stdout: |
+        3150 is geen lang jaar en telt 420 dagen.

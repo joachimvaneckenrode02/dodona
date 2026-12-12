@@ -1,0 +1,58 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        420
+        300
+      stdout: |
+        Grootste tegel: 60 cm
+        Aantal tegels: 35
+  - testcases:
+    - stdin: |
+        500
+        500
+      stdout: |
+        Grootste tegel: 500 cm
+        Aantal tegels: 1
+  - testcases:
+    - stdin: |
+        360
+        240
+      stdout: |
+        Grootste tegel: 120 cm
+        Aantal tegels: 6
+  - testcases:
+    - stdin: |
+        301
+        200
+      stdout: |
+        Grootste tegel: 1 cm
+        Aantal tegels: 60200
+  - testcases:
+    - stdin: |
+        150
+        600
+      stdout: |
+        Grootste tegel: 150 cm
+        Aantal tegels: 4
+  - testcases:
+    - stdin: |
+        97
+        89
+      stdout: |
+        Grootste tegel: 1 cm
+        Aantal tegels: 8633
+  - testcases:
+    - stdin: |
+        1024
+        640
+      stdout: |
+        Grootste tegel: 128 cm
+        Aantal tegels: 40
+  - testcases:
+    - stdin: |
+        45
+        120
+      stdout: |
+        Grootste tegel: 15 cm
+        Aantal tegels: 24

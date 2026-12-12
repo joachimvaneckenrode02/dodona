@@ -1,0 +1,79 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        8200
+        10450
+        6300
+        12000
+        9050
+      stdout: |
+        Totaal: 46000 stappen
+        Gemiddelde: 9200.0 stappen
+        Dagen boven het gemiddelde: 2
+  - testcases:
+    - stdin: |
+        1
+        7000
+      stdout: |
+        Totaal: 7000 stappen
+        Gemiddelde: 7000.0 stappen
+        Dagen boven het gemiddelde: 0
+  - testcases:
+    - stdin: |
+        4
+        5000
+        5000
+        5000
+        5000
+      stdout: |
+        Totaal: 20000 stappen
+        Gemiddelde: 5000.0 stappen
+        Dagen boven het gemiddelde: 0
+  - testcases:
+    - stdin: |
+        7
+        3200
+        11800
+        9400
+        10100
+        2500
+        15600
+        8800
+      stdout: |
+        Totaal: 61400 stappen
+        Gemiddelde: 8771.4 stappen
+        Dagen boven het gemiddelde: 5
+  - testcases:
+    - stdin: |
+        3
+        1000
+        1001
+        1003
+      stdout: |
+        Totaal: 3004 stappen
+        Gemiddelde: 1001.3 stappen
+        Dagen boven het gemiddelde: 1
+  - testcases:
+    - stdin: |
+        6
+        12000
+        400
+        300
+        200
+        100
+        500
+      stdout: |
+        Totaal: 13500 stappen
+        Gemiddelde: 2250.0 stappen
+        Dagen boven het gemiddelde: 1
+  - testcases:
+    - stdin: |
+        2
+        9999
+        10000
+      stdout: |
+        Totaal: 19999 stappen
+        Gemiddelde: 9999.5 stappen
+        Dagen boven het gemiddelde: 1

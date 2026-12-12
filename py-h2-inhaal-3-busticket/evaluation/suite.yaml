@@ -1,0 +1,74 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        19
+        ja
+      stdout: |
+        Ticket: 1.75 euro
+  - testcases:
+    - stdin: |
+        41
+        nee
+      stdout: |
+        Ticket: 3.5 euro
+  - testcases:
+    - stdin: |
+        8
+        ja
+      stdout: |
+        Ticket: gratis
+  - testcases:
+    - stdin: |
+        25
+        ja
+      stdout: |
+        Ticket: 1.75 euro
+  - testcases:
+    - stdin: |
+        26
+        ja
+      stdout: |
+        Ticket: 2.8 euro
+  - testcases:
+    - stdin: |
+        11
+        nee
+      stdout: |
+        Ticket: gratis
+  - testcases:
+    - stdin: |
+        12
+        nee
+      stdout: |
+        Ticket: 3.5 euro
+  - testcases:
+    - stdin: |
+        12
+        ja
+      stdout: |
+        Ticket: 1.75 euro
+  - testcases:
+    - stdin: |
+        65
+        ja
+      stdout: |
+        Ticket: gratis
+  - testcases:
+    - stdin: |
+        64
+        ja
+      stdout: |
+        Ticket: 2.8 euro
+  - testcases:
+    - stdin: |
+        70
+        nee
+      stdout: |
+        Ticket: gratis
+  - testcases:
+    - stdin: |
+        20
+        nee
+      stdout: |
+        Ticket: 3.5 euro

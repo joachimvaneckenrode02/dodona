@@ -1,0 +1,68 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        0
+        0
+        40
+        60
+        210
+      stdout: |
+        Afstand: 72.11 km
+        Vliegtijd: 0 u 21 min
+        Brandstof over: 505.5 liter
+  - testcases:
+    - stdin: |
+        12
+        8
+        15
+        12
+        180
+      stdout: |
+        Afstand: 5.0 km
+        Vliegtijd: 0 u 2 min
+        Brandstof over: 591.0 liter
+  - testcases:
+    - stdin: |
+        -20
+        35
+        64
+        -29
+        245.5
+      stdout: |
+        Afstand: 105.6 km
+        Vliegtijd: 0 u 26 min
+        Brandstof over: 483.0 liter
+  - testcases:
+    - stdin: |
+        10
+        10
+        10
+        250
+        190
+      stdout: |
+        Afstand: 240.0 km
+        Vliegtijd: 1 u 16 min
+        Brandstof over: 258.0 liter
+  - testcases:
+    - stdin: |
+        150
+        -10
+        -134
+        -10
+        230
+      stdout: |
+        Afstand: 284.0 km
+        Vliegtijd: 1 u 15 min
+        Brandstof over: 262.5 liter
+  - testcases:
+    - stdin: |
+        3
+        7
+        5
+        8
+        160
+      stdout: |
+        Afstand: 2.24 km
+        Vliegtijd: 0 u 1 min
+        Brandstof over: 595.5 liter

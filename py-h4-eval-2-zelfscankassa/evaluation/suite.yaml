@@ -1,0 +1,58 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        2.5
+        1.2
+        4
+        0
+      stdout: |
+        Aantal artikelen: 3
+        Totaal: 7.7 euro
+  - testcases:
+    - stdin: |
+        9.99
+        0.01
+        0
+      stdout: |
+        Aantal artikelen: 2
+        Totaal: 10.0 euro
+  - testcases:
+    - stdin: |
+        19.9
+        0
+      stdout: |
+        Aantal artikelen: 1
+        Totaal: 19.9 euro
+  - testcases:
+    - stdin: |
+        0.5
+        0.5
+        0.5
+        0.5
+        0.5
+        0
+      stdout: |
+        Aantal artikelen: 5
+        Totaal: 2.5 euro
+  - testcases:
+    - stdin: |
+        3.2
+        7.45
+        1.1
+        12
+        0.8
+        5.6
+        2.3
+        0
+      stdout: |
+        Aantal artikelen: 7
+        Totaal: 32.45 euro
+  - testcases:
+    - stdin: |
+        100
+        250.5
+        0
+      stdout: |
+        Aantal artikelen: 2
+        Totaal: 350.5 euro

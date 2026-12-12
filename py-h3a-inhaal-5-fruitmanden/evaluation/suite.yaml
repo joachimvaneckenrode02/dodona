@@ -1,0 +1,58 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        420
+        300
+      stdout: |
+        Aantal manden: 60
+        Fruit per mand: 12
+  - testcases:
+    - stdin: |
+        500
+        500
+      stdout: |
+        Aantal manden: 500
+        Fruit per mand: 2
+  - testcases:
+    - stdin: |
+        360
+        240
+      stdout: |
+        Aantal manden: 120
+        Fruit per mand: 5
+  - testcases:
+    - stdin: |
+        301
+        200
+      stdout: |
+        Aantal manden: 1
+        Fruit per mand: 501
+  - testcases:
+    - stdin: |
+        150
+        600
+      stdout: |
+        Aantal manden: 150
+        Fruit per mand: 5
+  - testcases:
+    - stdin: |
+        97
+        89
+      stdout: |
+        Aantal manden: 1
+        Fruit per mand: 186
+  - testcases:
+    - stdin: |
+        1024
+        640
+      stdout: |
+        Aantal manden: 128
+        Fruit per mand: 13
+  - testcases:
+    - stdin: |
+        45
+        120
+      stdout: |
+        Aantal manden: 15
+        Fruit per mand: 11

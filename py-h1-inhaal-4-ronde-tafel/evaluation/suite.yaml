@@ -1,0 +1,44 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        1.2
+      stdout: |
+        Oppervlakte: 1.13 m2
+        Omtrek: 3.77 m
+        Aantal stoelen: 6
+  - testcases:
+    - stdin: |
+        1.5
+      stdout: |
+        Oppervlakte: 1.77 m2
+        Omtrek: 4.71 m
+        Aantal stoelen: 7
+  - testcases:
+    - stdin: |
+        0.9
+      stdout: |
+        Oppervlakte: 0.64 m2
+        Omtrek: 2.83 m
+        Aantal stoelen: 4
+  - testcases:
+    - stdin: |
+        2
+      stdout: |
+        Oppervlakte: 3.14 m2
+        Omtrek: 6.28 m
+        Aantal stoelen: 10
+  - testcases:
+    - stdin: |
+        1.8
+      stdout: |
+        Oppervlakte: 2.54 m2
+        Omtrek: 5.65 m
+        Aantal stoelen: 9
+  - testcases:
+    - stdin: |
+        2.4
+      stdout: |
+        Oppervlakte: 4.52 m2
+        Omtrek: 7.54 m
+        Aantal stoelen: 12

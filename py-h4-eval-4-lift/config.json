@@ -1,0 +1,17 @@
+{
+  "description": {
+    "names": {
+      "nl": "Lift"
+    }
+  },
+  "evaluation": {
+    "judge": "tested",
+    "plan_name": "suite.yaml"
+  },
+  "programming_language": "python",
+  "labels": [
+    "python",
+    "hoofdstuk 4",
+    "gemiddeld"
+  ]
+}

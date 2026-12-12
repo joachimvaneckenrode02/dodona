@@ -1,0 +1,65 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        1000
+        6
+        300
+      stdout: |
+        Aantal maanden: 4
+        Totale interest: 11.12 euro
+        Laatste afbetaling: 111.12 euro
+  - testcases:
+    - stdin: |
+        2500
+        4.5
+        150
+      stdout: |
+        Aantal maanden: 18
+        Totale interest: 86.43 euro
+        Laatste afbetaling: 36.43 euro
+  - testcases:
+    - stdin: |
+        800
+        0
+        200
+      stdout: |
+        Aantal maanden: 4
+        Totale interest: 0.0 euro
+        Laatste afbetaling: 200.0 euro
+  - testcases:
+    - stdin: |
+        500
+        12
+        600
+      stdout: |
+        Aantal maanden: 1
+        Totale interest: 5.0 euro
+        Laatste afbetaling: 505.0 euro
+  - testcases:
+    - stdin: |
+        12000
+        3.9
+        410
+      stdout: |
+        Aantal maanden: 31
+        Totale interest: 630.3 euro
+        Laatste afbetaling: 330.3 euro
+  - testcases:
+    - stdin: |
+        3200
+        8.4
+        95
+      stdout: |
+        Aantal maanden: 39
+        Totale interest: 462.36 euro
+        Laatste afbetaling: 52.36 euro
+  - testcases:
+    - stdin: |
+        1500
+        7.2
+        500
+      stdout: |
+        Aantal maanden: 4
+        Totale interest: 18.25 euro
+        Laatste afbetaling: 18.25 euro

@@ -1,0 +1,50 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        14
+        12.5
+        16
+      stdout: |
+        Gemiddelde: 14.2 op 20
+        Percentage: 70.8 %
+  - testcases:
+    - stdin: |
+        10
+        10
+        10
+      stdout: |
+        Gemiddelde: 10.0 op 20
+        Percentage: 50.0 %
+  - testcases:
+    - stdin: |
+        7.5
+        9
+        8
+      stdout: |
+        Gemiddelde: 8.2 op 20
+        Percentage: 40.8 %
+  - testcases:
+    - stdin: |
+        20
+        19.5
+        18
+      stdout: |
+        Gemiddelde: 19.2 op 20
+        Percentage: 95.8 %
+  - testcases:
+    - stdin: |
+        0
+        4
+        13.5
+      stdout: |
+        Gemiddelde: 5.8 op 20
+        Percentage: 29.2 %
+  - testcases:
+    - stdin: |
+        11
+        12
+        14
+      stdout: |
+        Gemiddelde: 12.3 op 20
+        Percentage: 61.7 %

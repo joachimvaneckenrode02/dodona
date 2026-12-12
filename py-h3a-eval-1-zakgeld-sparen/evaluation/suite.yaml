@@ -1,0 +1,74 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        5
+      stdout: |
+        Week 1 - 5 euro
+        Week 2 - 7 euro
+        Week 3 - 9 euro
+        Week 4 - 11 euro
+        Totaal: 32 euro
+  - testcases:
+    - stdin: |
+        1
+        10
+      stdout: |
+        Week 1 - 10 euro
+        Totaal: 10 euro
+  - testcases:
+    - stdin: |
+        6
+        1
+      stdout: |
+        Week 1 - 1 euro
+        Week 2 - 3 euro
+        Week 3 - 5 euro
+        Week 4 - 7 euro
+        Week 5 - 9 euro
+        Week 6 - 11 euro
+        Totaal: 36 euro
+  - testcases:
+    - stdin: |
+        10
+        3
+      stdout: |
+        Week 1 - 3 euro
+        Week 2 - 5 euro
+        Week 3 - 7 euro
+        Week 4 - 9 euro
+        Week 5 - 11 euro
+        Week 6 - 13 euro
+        Week 7 - 15 euro
+        Week 8 - 17 euro
+        Week 9 - 19 euro
+        Week 10 - 21 euro
+        Totaal: 120 euro
+  - testcases:
+    - stdin: |
+        3
+        0
+      stdout: |
+        Week 1 - 0 euro
+        Week 2 - 2 euro
+        Week 3 - 4 euro
+        Totaal: 6 euro
+  - testcases:
+    - stdin: |
+        12
+        7
+      stdout: |
+        Week 1 - 7 euro
+        Week 2 - 9 euro
+        Week 3 - 11 euro
+        Week 4 - 13 euro
+        Week 5 - 15 euro
+        Week 6 - 17 euro
+        Week 7 - 19 euro
+        Week 8 - 21 euro
+        Week 9 - 23 euro
+        Week 10 - 25 euro
+        Week 11 - 27 euro
+        Week 12 - 29 euro
+        Totaal: 216 euro

@@ -1,0 +1,42 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        Noor
+        3
+        9.5
+        1
+      stdout: |
+        Hallo Noor, het totaal is 33.0 euro.
+  - testcases:
+    - stdin: |
+        Milan
+        1
+        11.25
+        0
+      stdout: |
+        Hallo Milan, het totaal is 11.25 euro.
+  - testcases:
+    - stdin: |
+        Fien
+        0
+        8.9
+        2
+      stdout: |
+        Hallo Fien, het totaal is 9.0 euro.
+  - testcases:
+    - stdin: |
+        Jef
+        4
+        10.75
+        3
+      stdout: |
+        Hallo Jef, het totaal is 56.5 euro.
+  - testcases:
+    - stdin: |
+        Marie-Lou
+        15
+        7.2
+        6
+      stdout: |
+        Hallo Marie-Lou, het totaal is 135.0 euro.

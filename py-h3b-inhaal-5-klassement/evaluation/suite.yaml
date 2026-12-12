@@ -1,0 +1,117 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        Lotte
+        31.5
+        Mats
+        44
+        Noor
+        72.5
+        Sem
+        40
+      stdout: |
+        Winnaar: Noor
+        Score: 72.5 punten
+        Gemiddelde score: 47.0 punten
+        Lager dan het gemiddelde:
+        Lotte
+        Mats
+        Sem
+  - testcases:
+    - stdin: |
+        1
+        Jade
+        55
+      stdout: |
+        Winnaar: Jade
+        Score: 55.0 punten
+        Gemiddelde score: 55.0 punten
+        Lager dan het gemiddelde:
+  - testcases:
+    - stdin: |
+        3
+        Amir
+        12.5
+        Bo
+        12.5
+        Cato
+        12.5
+      stdout: |
+        Winnaar: Amir
+        Score: 12.5 punten
+        Gemiddelde score: 12.5 punten
+        Lager dan het gemiddelde:
+  - testcases:
+    - stdin: |
+        5
+        Finn
+        88
+        Liv
+        49.5
+        Tuur
+        35
+        Ella
+        8.5
+        Ruben
+        88
+      stdout: |
+        Winnaar: Finn
+        Score: 88.0 punten
+        Gemiddelde score: 53.8 punten
+        Lager dan het gemiddelde:
+        Liv
+        Tuur
+        Ella
+  - testcases:
+    - stdin: |
+        2
+        Yara
+        61
+        Kobe
+        19.5
+      stdout: |
+        Winnaar: Yara
+        Score: 61.0 punten
+        Gemiddelde score: 40.25 punten
+        Lager dan het gemiddelde:
+        Kobe
+  - testcases:
+    - stdin: |
+        6
+        Iris
+        22
+        Wout
+        9.5
+        Nina
+        12
+        Stan
+        3
+        Lars
+        22.5
+        Mila
+        39.5
+      stdout: |
+        Winnaar: Mila
+        Score: 39.5 punten
+        Gemiddelde score: 18.08 punten
+        Lager dan het gemiddelde:
+        Wout
+        Nina
+        Stan
+  - testcases:
+    - stdin: |
+        3
+        Ona
+        80
+        Pim
+        150
+        Rik
+        115
+      stdout: |
+        Winnaar: Pim
+        Score: 150.0 punten
+        Gemiddelde score: 115.0 punten
+        Lager dan het gemiddelde:
+        Ona

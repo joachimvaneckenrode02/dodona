@@ -1,0 +1,68 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        0
+        0
+        400
+        600
+        9.5
+      stdout: |
+        Afstand: 721.11 m
+        Vliegtijd: 1 min 16 s
+        Batterij over: 69.6 %
+  - testcases:
+    - stdin: |
+        120
+        80
+        150
+        120
+        12
+      stdout: |
+        Afstand: 50.0 m
+        Vliegtijd: 0 min 5 s
+        Batterij over: 98.0 %
+  - testcases:
+    - stdin: |
+        -200
+        350
+        640
+        -290
+        14.5
+      stdout: |
+        Afstand: 1056.03 m
+        Vliegtijd: 1 min 13 s
+        Batterij over: 70.8 %
+  - testcases:
+    - stdin: |
+        10
+        10
+        10
+        910
+        7.5
+      stdout: |
+        Afstand: 900.0 m
+        Vliegtijd: 2 min 0 s
+        Batterij over: 52.0 %
+  - testcases:
+    - stdin: |
+        500
+        -100
+        -340
+        -100
+        11
+      stdout: |
+        Afstand: 840.0 m
+        Vliegtijd: 1 min 17 s
+        Batterij over: 69.2 %
+  - testcases:
+    - stdin: |
+        33
+        47
+        35
+        48
+        8
+      stdout: |
+        Afstand: 2.24 m
+        Vliegtijd: 0 min 1 s
+        Batterij over: 99.6 %

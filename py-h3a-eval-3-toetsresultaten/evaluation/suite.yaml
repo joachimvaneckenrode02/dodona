@@ -1,0 +1,80 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        12
+        8.5
+        15
+        10
+        9
+      stdout: |
+        Geslaagd: 3
+        Niet geslaagd: 2
+        Gemiddelde: 10.9
+  - testcases:
+    - stdin: |
+        1
+        20
+      stdout: |
+        Geslaagd: 1
+        Niet geslaagd: 0
+        Gemiddelde: 20.0
+  - testcases:
+    - stdin: |
+        3
+        9.5
+        4
+        7
+      stdout: |
+        Geslaagd: 0
+        Niet geslaagd: 3
+        Gemiddelde: 6.8
+  - testcases:
+    - stdin: |
+        4
+        10
+        10
+        10
+        10
+      stdout: |
+        Geslaagd: 4
+        Niet geslaagd: 0
+        Gemiddelde: 10.0
+  - testcases:
+    - stdin: |
+        8
+        13
+        17.5
+        6
+        11
+        9.5
+        14
+        19
+        3
+      stdout: |
+        Geslaagd: 5
+        Niet geslaagd: 3
+        Gemiddelde: 11.6
+  - testcases:
+    - stdin: |
+        2
+        0
+        20
+      stdout: |
+        Geslaagd: 1
+        Niet geslaagd: 1
+        Gemiddelde: 10.0
+  - testcases:
+    - stdin: |
+        6
+        10.5
+        9.9
+        12
+        18
+        7
+        16
+      stdout: |
+        Geslaagd: 4
+        Niet geslaagd: 2
+        Gemiddelde: 12.2
