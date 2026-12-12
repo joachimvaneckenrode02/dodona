@@ -1,0 +1,65 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        3.5
+        -2
+        7.5
+        0
+        4
+      stdout: |
+        Hoogste: 7.5 °C
+        Laagste: -2.0 °C
+        Verschil: 9.5 °C
+  - testcases:
+    - stdin: |
+        1
+        -6.5
+      stdout: |
+        Hoogste: -6.5 °C
+        Laagste: -6.5 °C
+        Verschil: 0.0 °C
+  - testcases:
+    - stdin: |
+        3
+        -8
+        -3.5
+        -12
+      stdout: |
+        Hoogste: -3.5 °C
+        Laagste: -12.0 °C
+        Verschil: 8.5 °C
+  - testcases:
+    - stdin: |
+        4
+        12
+        15.5
+        21
+        18
+      stdout: |
+        Hoogste: 21.0 °C
+        Laagste: 12.0 °C
+        Verschil: 9.0 °C
+  - testcases:
+    - stdin: |
+        2
+        -0.5
+        0.5
+      stdout: |
+        Hoogste: 0.5 °C
+        Laagste: -0.5 °C
+        Verschil: 1.0 °C
+  - testcases:
+    - stdin: |
+        6
+        1
+        2
+        3
+        -3
+        -2
+        -1
+      stdout: |
+        Hoogste: 3.0 °C
+        Laagste: -3.0 °C
+        Verschil: 6.0 °C

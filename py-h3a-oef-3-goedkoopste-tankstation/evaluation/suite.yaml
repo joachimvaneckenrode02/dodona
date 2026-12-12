@@ -1,0 +1,58 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        1.729
+        1.689
+        1.705
+        1.699
+      stdout: |
+        Laagste prijs: 1.689 euro
+        Station: 2
+  - testcases:
+    - stdin: |
+        1
+        1.8
+      stdout: |
+        Laagste prijs: 1.8 euro
+        Station: 1
+  - testcases:
+    - stdin: |
+        3
+        1.65
+        1.7
+        1.75
+      stdout: |
+        Laagste prijs: 1.65 euro
+        Station: 1
+  - testcases:
+    - stdin: |
+        5
+        1.9
+        1.85
+        1.8
+        1.75
+        1.7
+      stdout: |
+        Laagste prijs: 1.7 euro
+        Station: 5
+  - testcases:
+    - stdin: |
+        4
+        1.72
+        1.68
+        1.68
+        1.7
+      stdout: |
+        Laagste prijs: 1.68 euro
+        Station: 2
+  - testcases:
+    - stdin: |
+        3
+        2.05
+        2.05
+        2.05
+      stdout: |
+        Laagste prijs: 2.05 euro
+        Station: 1

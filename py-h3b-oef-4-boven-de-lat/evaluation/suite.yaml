@@ -1,0 +1,56 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        172
+        185
+        168
+        190
+        180
+        180
+      stdout: |
+        [185, 190, 180]
+        Aantal finalisten: 3
+  - testcases:
+    - stdin: |
+        3
+        150
+        155
+        160
+        170
+      stdout: |
+        []
+        Aantal finalisten: 0
+  - testcases:
+    - stdin: |
+        1
+        200
+        200
+      stdout: |
+        [200]
+        Aantal finalisten: 1
+  - testcases:
+    - stdin: |
+        4
+        181
+        182
+        183
+        184
+        100
+      stdout: |
+        [181, 182, 183, 184]
+        Aantal finalisten: 4
+  - testcases:
+    - stdin: |
+        6
+        165
+        175
+        165
+        175
+        165
+        175
+        170
+      stdout: |
+        [175, 175, 175]
+        Aantal finalisten: 3

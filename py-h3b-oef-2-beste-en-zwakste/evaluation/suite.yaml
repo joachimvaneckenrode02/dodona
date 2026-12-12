@@ -1,0 +1,56 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        12
+        31
+        8
+        25
+        19
+      stdout: |
+        [12, 31, 8, 25, 19]
+        Hoogste: 31
+        Laagste: 8
+  - testcases:
+    - stdin: |
+        1
+        40
+      stdout: |
+        [40]
+        Hoogste: 40
+        Laagste: 40
+  - testcases:
+    - stdin: |
+        3
+        -5
+        -2
+        -9
+      stdout: |
+        [-5, -2, -9]
+        Hoogste: -2
+        Laagste: -9
+  - testcases:
+    - stdin: |
+        4
+        7
+        7
+        7
+        7
+      stdout: |
+        [7, 7, 7, 7]
+        Hoogste: 7
+        Laagste: 7
+  - testcases:
+    - stdin: |
+        6
+        100
+        90
+        80
+        70
+        60
+        50
+      stdout: |
+        [100, 90, 80, 70, 60, 50]
+        Hoogste: 100
+        Laagste: 50

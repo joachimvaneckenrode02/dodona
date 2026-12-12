@@ -1,0 +1,51 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        5
+        4
+        7
+        10
+        3
+        8
+      stdout: |
+        Even: 3
+        Oneven: 2
+  - testcases:
+    - stdin: |
+        1
+        0
+      stdout: |
+        Even: 1
+        Oneven: 0
+  - testcases:
+    - stdin: |
+        3
+        1
+        3
+        5
+      stdout: |
+        Even: 0
+        Oneven: 3
+  - testcases:
+    - stdin: |
+        4
+        2
+        2
+        2
+        2
+      stdout: |
+        Even: 4
+        Oneven: 0
+  - testcases:
+    - stdin: |
+        6
+        11
+        20
+        -4
+        -7
+        100
+        33
+      stdout: |
+        Even: 3
+        Oneven: 3

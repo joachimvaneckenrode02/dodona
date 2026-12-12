@@ -1,0 +1,42 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        Aya
+        Ben
+        Cas
+        Dina
+      stdout: |
+        Dina
+        Cas
+        Ben
+        Aya
+  - testcases:
+    - stdin: |
+        1
+        Eli
+      stdout: |
+        Eli
+  - testcases:
+    - stdin: |
+        2
+        Fien
+        Gust
+      stdout: |
+        Gust
+        Fien
+  - testcases:
+    - stdin: |
+        5
+        Hanne
+        Ilias
+        Jutta
+        Kobe
+        Lena
+      stdout: |
+        Lena
+        Kobe
+        Jutta
+        Ilias
+        Hanne

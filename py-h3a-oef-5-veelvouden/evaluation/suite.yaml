@@ -1,0 +1,67 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        10
+        30
+        7
+      stdout: |
+        14
+        21
+        28
+        Aantal: 3
+        Som: 63
+  - testcases:
+    - stdin: |
+        1
+        20
+        5
+      stdout: |
+        5
+        10
+        15
+        20
+        Aantal: 4
+        Som: 50
+  - testcases:
+    - stdin: |
+        8
+        9
+        10
+      stdout: |
+        Aantal: 0
+        Som: 0
+  - testcases:
+    - stdin: |
+        12
+        48
+        12
+      stdout: |
+        12
+        24
+        36
+        48
+        Aantal: 4
+        Som: 120
+  - testcases:
+    - stdin: |
+        100
+        130
+        9
+      stdout: |
+        108
+        117
+        126
+        Aantal: 3
+        Som: 351
+  - testcases:
+    - stdin: |
+        0
+        6
+        3
+      stdout: |
+        0
+        3
+        6
+        Aantal: 3
+        Som: 9

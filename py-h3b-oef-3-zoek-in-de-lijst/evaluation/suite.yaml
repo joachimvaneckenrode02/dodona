@@ -1,0 +1,58 @@
+- tab: Basis
+  contexts:
+  - testcases:
+    - stdin: |
+        4
+        Aya
+        Ben
+        Cas
+        Dina
+        Cas
+      stdout: |
+        Cas staat op plaats 3
+  - testcases:
+    - stdin: |
+        3
+        Eli
+        Fien
+        Gust
+        Hanne
+      stdout: |
+        Hanne staat niet op de lijst
+  - testcases:
+    - stdin: |
+        1
+        Ilias
+        Ilias
+      stdout: |
+        Ilias staat op plaats 1
+  - testcases:
+    - stdin: |
+        5
+        Jutta
+        Kobe
+        Lena
+        Mo
+        Noa
+        Noa
+      stdout: |
+        Noa staat op plaats 5
+  - testcases:
+    - stdin: |
+        5
+        Jutta
+        Kobe
+        Lena
+        Mo
+        Noa
+        Jutta
+      stdout: |
+        Jutta staat op plaats 1
+  - testcases:
+    - stdin: |
+        2
+        Ona
+        Pim
+        ona
+      stdout: |
+        ona staat niet op de lijst
