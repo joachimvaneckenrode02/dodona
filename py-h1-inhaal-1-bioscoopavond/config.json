@@ -13,5 +13,9 @@
     "python",
     "hoofdstuk 1",
     "makkelijk"
-  ]
+  ],
+  "internals": {
+    "token": "qKHeTQrvFGYM-dwq_i3RuDp2z_5Y8zaenK-wB_xVn5smhHWu6BgdfWYwjRN66y7X",
+    "_info": "These fields are used for internal bookkeeping in Dodona, please do not change them."
+  }
 }

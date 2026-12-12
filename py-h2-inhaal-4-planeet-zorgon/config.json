@@ -13,5 +13,9 @@
     "python",
     "hoofdstuk 2",
     "gemiddeld"
-  ]
+  ],
+  "internals": {
+    "token": "niJiYzvEf2QsHV6rvCEw4UwUAHZ7y85BiUMvejH_ezrs5r8ZSqTMNykXkx8WsFM7",
+    "_info": "These fields are used for internal bookkeeping in Dodona, please do not change them."
+  }
 }
